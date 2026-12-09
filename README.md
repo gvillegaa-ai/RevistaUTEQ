@@ -9,7 +9,7 @@ Aplicación móvil desarrollada en Android Studio que permite visualizar revista
 ![Pantalla 1](Pantalla1.png)
 
 ### Pantalla 2
-![Pantalla 2](Pantalla2.png)
+![Pantalla 2](Patalla2.png)
 
 ### Pantalla 3
-![Pantalla 3](Pantalla3.png)
+![Pantalla 3](Patalla3.png)
