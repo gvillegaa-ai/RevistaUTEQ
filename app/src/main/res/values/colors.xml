@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_green">#17623B</color>
+    <color name="dark_green">#0E4B2C</color>
+    <color name="accent_gold">#F6C531</color>
+    <color name="bg_main">#F4F6F4</color>
+    <color name="status_pill_bg">#FAF4DE</color>
+</resources>

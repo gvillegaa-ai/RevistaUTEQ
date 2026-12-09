@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RevistasUTEQ" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#17623B</item>
+        <item name="colorSecondary">#F6C531</item>
+        <item name="android:statusBarColor">#17623B</item>
+        <item name="android:navigationBarColor">#F4F6F4</item>
+    </style>
+</resources>

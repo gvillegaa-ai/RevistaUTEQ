@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="44dp"
+    android:height="44dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Shield outer ring -->
+    <path
+        android:fillColor="#C7A30A"
+        android:pathData="M50,5 C25,5 10,20 10,45 C10,75 50,95 50,95 C50,95 90,75 90,45 C90,20 75,5 50,5 Z" />
+
+    <!-- Shield inner background -->
+    <path
+        android:fillColor="#17623B"
+        android:pathData="M50,9 C28,9 14,23 14,45 C14,71 50,89 50,89 C50,89 86,71 86,45 C86,23 72,9 50,9 Z" />
+
+    <!-- Central UTEQ letters or gear/torch symbol -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,28 L43,28 L43,55 C43,62 46,65 50,65 C54,65 57,62 57,55 L57,28 L65,28 L65,56 C65,67 59,73 50,73 C41,73 35,67 35,56 Z" />
+    <path
+        android:fillColor="#F6C531"
+        android:pathData="M46,20 L54,20 L54,24 L46,24 Z" />
+</vector>
